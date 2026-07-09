@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BridgeWise Consulting | Career & Business Consulting</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #18212f; background: #f7f9fc; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0f2742, #315d8c); color: white; padding: 70px 10%; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:70px; }
+    nav h2 { font-size: 24px; }
+    nav a { color:white; text-decoration:none; margin-left:22px; font-size:14px; }
+    .hero { max-width: 900px; }
+    .hero h1 { font-size: 54px; line-height:1.1; margin-bottom:22px; }
+    .hero p { font-size: 21px; max-width:760px; opacity:.95; margin-bottom:30px; }
+    .btn { display:inline-block; padding:14px 24px; background:#ffffff; color:#0f2742; border-radius:28px; text-decoration:none; font-weight:bold; margin-right:10px; }
+    .btn.secondary { background:transparent; color:white; border:1px solid white; }
+    section { padding:70px 10%; }
+    h2.section-title { font-size:36px; margin-bottom:18px; color:#0f2742; }
+    .intro { max-width:900px; font-size:18px; }
+    .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:24px; margin-top:30px; }
+    .card { background:white; padding:28px; border-radius:18px; box-shadow:0 8px 28px rgba(0,0,0,.06); }
+    .card h3 { color:#173f69; margin-bottom:12px; font-size:22px; }
+    .card p, .card li { color:#3b4656; font-size:16px; }
+    ul { padding-left:20px; }
+    .highlight { background:#eef5ff; border-left:5px solid #315d8c; padding:24px; border-radius:12px; margin-top:24px; }
+    .packages { grid-template-columns: repeat(4, 1fr); }
+    .price { font-size:28px; font-weight:bold; color:#0f2742; margin:16px 0; }
+    .about { display:grid; grid-template-columns: 1.1fr .9fr; gap:40px; align-items:center; }
+    .badge { display:inline-block; background:#e8f0fb; color:#173f69; padding:8px 12px; border-radius:20px; margin:6px 6px 0 0; font-size:14px; }
+    .cta { background:#0f2742; color:white; text-align:center; }
+    .cta h2 { color:white; font-size:38px; margin-bottom:16px; }
+    .cta p { max-width:760px; margin:0 auto 26px; font-size:18px; }
+    footer { padding:28px 10%; background:#081827; color:white; text-align:center; font-size:14px; }
+    @media(max-width:900px){
+      .grid, .packages, .about { grid-template-columns:1fr; }
+      .hero h1 { font-size:38px; }
+      nav { display:block; }
+      nav div { margin-top:15px; }
+      nav a { margin-left:0; margin-right:15px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <h2>BridgeWise Consulting</h2>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="hero">
+    <h1>Helping professionals and organizations move forward with clarity.</h1>
+    <p>Career strategy, business consulting, interview preparation, LinkedIn optimization, and digital transformation guidance for people and teams ready for their next level.</p>
+    <a class="btn" href="#contact">Book a Consultation</a>
+    <a class="btn secondary" href="#services">Explore Services</a>
+  </div>
+</header>
+
+<section id="services">
+  <h2 class="section-title">What I Help With</h2>
+  <p class="intro">Whether you are a professional navigating a career transition or an organization trying to improve the way work gets done, I help simplify complexity, create structure, and define practical next steps.</p>
+  <div class="grid">
+    <div class="card"><h3>Career Strategy</h3><p>For mid-career professionals who need clarity, confidence, and a stronger plan for their next role.</p><ul><li>Career direction</li><li>Job search strategy</li><li>Role positioning</li><li>Confidence building</li></ul></div>
+    <div class="card"><h3>Resume & LinkedIn</h3><p>Recruiter-friendly positioning that highlights your strengths and makes your experience easier to understand.</p><ul><li>Resume review</li><li>LinkedIn optimization</li><li>Headline and About section</li><li>ATS-friendly improvements</li></ul></div>
+    <div class="card"><h3>Interview Preparation</h3><p>Practical coaching to help you communicate your experience with structure, confidence, and impact.</p><ul><li>Mock interviews</li><li>Behavioral questions</li><li>Storytelling practice</li><li>Offer discussion</li></ul></div>
+    <div class="card"><h3>Business Consulting</h3><p>Support for teams that need help turning business problems into structured, scalable solutions.</p><ul><li>Business analysis</li><li>Process improvement</li><li>Requirements discovery</li><li>Stakeholder alignment</li></ul></div>
+    <div class="card"><h3>Digital Transformation</h3><p>Guidance for organizations working on modern platforms, workflows, customer experience, and operational change.</p><ul><li>Product discovery</li><li>Agile delivery support</li><li>Change management</li><li>Enterprise platform thinking</li></ul></div>
+    <div class="card"><h3>AI Readiness</h3><p>Helping professionals and teams understand how AI can support better work, better decisions, and smarter delivery.</p><ul><li>AI for business users</li><li>Prompting basics</li><li>AI-assisted workflows</li><li>Future-ready skills</li></ul></div>
+  </div>
+</section>
+
+<section id="packages">
+  <h2 class="section-title">Starter Packages</h2>
+  <p class="intro">Simple, focused sessions designed to create immediate value.</p>
+  <div class="grid packages">
+    <div class="card"><h3>Career Clarity Call</h3><p class="price">$30/hr</p><p>Best for professionals who need direction, job search strategy, or role positioning.</p></div>
+    <div class="card"><h3>Resume Review</h3><p class="price">$30/hr</p><p>ATS-friendly feedback and positioning improvements for your target roles.</p></div>
+    <div class="card"><h3>LinkedIn Refresh</h3><p class="price">$30/hr</p><p>Headline, About section, services, and profile positioning for better visibility.</p></div>
+    <div class="card"><h3>Mock Interview</h3><p class="price">$30/hr</p><p>Practice answers, improve confidence, and prepare structured career stories.</p></div>
+  </div>
+  <div class="highlight"><strong>Note:</strong> Custom business consulting and corporate training engagements can be scoped based on requirements.</div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h2 class="section-title">About Bhavana</h2>
+      <p>I am a Principal Consultant and Enterprise Business Analyst with 10+ years of experience across healthcare, banking, financial services, and digital transformation. I enjoy solving complex problems, helping people communicate their value, and supporting organizations in turning ideas into practical, scalable solutions.</p>
+      <p style="margin-top:16px;">My approach is simple: listen deeply, simplify the problem, create structure, and define clear next steps.</p>
+    </div>
+    <div class="card">
+      <h3>Areas of Focus</h3>
+      <span class="badge">Career Strategy</span><span class="badge">Business Analysis</span><span class="badge">Digital Transformation</span><span class="badge">AI Readiness</span><span class="badge">LinkedIn Optimization</span><span class="badge">Interview Prep</span><span class="badge">Process Improvement</span><span class="badge">Stakeholder Alignment</span>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Ready to get clarity?</h2>
+  <p>If you are looking for practical guidance for your career, profile, interviews, or business challenges, I would be happy to connect.</p>
+  <a class="btn" href="mailto:your.email@email.com">Contact Me</a>
+</section>
+
+<footer>© 2026 BridgeWise Consulting. All rights reserved.</footer>
+</body>
+</html>
